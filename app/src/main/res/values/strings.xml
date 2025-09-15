@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Custom Keyboard Layout (Diktor)</string>
+    <string name="keyboard_layouts_label">Custom</string>
+    <string name="keyboard_layout_ru_label">Russian (Custom Diktor)</string>
+</resources>

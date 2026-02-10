@@ -1,3 +1,5 @@
+**The same as:** https://github.com/fnvm/keyboardlayoutxkb
+
 ## Build
 
 Requirements:
